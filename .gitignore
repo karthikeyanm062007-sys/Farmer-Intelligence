@@ -1,0 +1,26 @@
+# Dependencies & Virtualenvs
+node_modules/
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & Local Databases
+.env
+backend/.env
+frontend/.env
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Build outputs
+frontend/dist/
+dist/
+build/
+
+# Logs & IDE
+*.log
+.vscode/
+.idea/
